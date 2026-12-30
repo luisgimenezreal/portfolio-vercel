@@ -14,7 +14,7 @@ export default function NotebooksPage() {
   return (
     <>
       <Header />
-      <main className="pt-20 min-h-screen bg-gray-50 dark:bg-gray-900">
+      <main className="min-h-screen bg-gray-50 dark:bg-gray-900">
         <div className="container mx-auto px-6 py-12">
           <motion.div
             initial={{ opacity: 0, y: 20 }}

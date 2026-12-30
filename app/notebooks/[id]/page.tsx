@@ -17,7 +17,7 @@ export default function NotebookPage({ params }: { params: Promise<{ id: string 
     return (
       <>
         <Header />
-        <main className="pt-20 min-h-screen bg-gray-50 dark:bg-gray-900">
+        <main className="min-h-screen bg-gray-50 dark:bg-gray-900">
           <div className="container mx-auto px-6 py-12">
             <div className="text-center">
               <h1 className="text-4xl font-bold mb-4 text-gray-800 dark:text-white">
@@ -54,7 +54,7 @@ export default function NotebookPage({ params }: { params: Promise<{ id: string 
   return (
     <>
       <Header />
-      <main className="pt-20 min-h-screen bg-gray-50 dark:bg-gray-900">
+      <main className="min-h-screen bg-gray-50 dark:bg-gray-900">
         <div className="container mx-auto px-6 py-12">
           <motion.div
             initial={{ opacity: 0, y: 20 }}

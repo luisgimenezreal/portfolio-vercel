@@ -19,14 +19,14 @@ export default function ProjectPage({ params }: { params: Promise<{ id: string }
     return (
       <>
         <Header />
-        <main className="pt-20 min-h-screen bg-gray-50 dark:bg-gray-900">
+        <main className="min-h-screen bg-gray-50 dark:bg-gray-900">
           <div className="container mx-auto px-6 py-12">
             <div className="text-center">
               <h1 className="text-4xl font-bold mb-4 text-gray-800 dark:text-white">
                 Proyecto no encontrado
               </h1>
               <Link
-                href="/#projects"
+                href="/#sobre"
                 className="text-blue-600 dark:text-blue-400 hover:underline"
               >
                 Volver a proyectos
@@ -42,7 +42,7 @@ export default function ProjectPage({ params }: { params: Promise<{ id: string }
   return (
     <>
       <Header />
-      <main className="pt-20 min-h-screen bg-gray-50 dark:bg-gray-900">
+      <main className="min-h-screen bg-gray-50 dark:bg-gray-900">
         <div className="container mx-auto px-6 py-12">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -50,7 +50,7 @@ export default function ProjectPage({ params }: { params: Promise<{ id: string }
             transition={{ duration: 0.6 }}
           >
             <Link
-              href="/#projects"
+              href="/#sobre"
               className="inline-flex items-center space-x-2 text-blue-600 dark:text-blue-400 hover:text-blue-800 dark:hover:text-blue-300 mb-8 transition-colors"
             >
               <ArrowLeft size={20} />

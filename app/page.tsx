@@ -1,25 +1,35 @@
-import Header from '@/components/Header';
 import Footer from '@/components/Footer';
-import Hero from '@/components/sections/Hero';
-import About from '@/components/sections/About';
-import Experience from '@/components/sections/Experience';
-import Skills from '@/components/sections/Skills';
-import Projects from '@/components/sections/Projects';
-import Education from '@/components/sections/Education';
-import Contact from '@/components/sections/Contact';
+import Header from '@/components/Header';
+import AboutTabs from '@/components/home/AboutTabs';
+import PriceCalendar from '@/components/home/PriceCalendar';
 
 export default function Home() {
   return (
     <>
-      <Header />
-      <main>
-        <Hero />
-        <About />
-        <Experience />
-        <Skills />
-        <Projects />
-        <Education />
-        <Contact />
+      <div className="sitio portada">
+        <Header />
+        <div className="in top">
+          <div>
+            <h1>Automatizo el trabajo de revenue en hoteles</h1>
+            <p>Soy economista y analista de datos, de Mallorca.</p>
+            <div className="act">
+              <a className="btn" href="#contacto">
+                Escribirme
+              </a>
+              <a className="txt" href="#sobre">
+                Sobre mí
+              </a>
+            </div>
+          </div>
+          <PriceCalendar />
+        </div>
+      </div>
+      <main className="sitio">
+        <div className="more" id="sobre">
+          <div className="in">
+            <AboutTabs />
+          </div>
+        </div>
       </main>
       <Footer />
     </>
