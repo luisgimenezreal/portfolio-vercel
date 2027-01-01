@@ -1,9 +1,8 @@
 import type { Metadata, Viewport } from 'next';
-import { Instrument_Sans, Newsreader } from 'next/font/google';
+import { Onest } from 'next/font/google';
 import './globals.css';
 
-const instrument = Instrument_Sans({ subsets: ['latin'], variable: '--font-instrument' });
-const newsreader = Newsreader({ subsets: ['latin'], axes: ['opsz'], variable: '--font-newsreader' });
+const onest = Onest({ subsets: ['latin'], variable: '--font-onest' });
 
 const title = 'Luis Giménez Real | Revenue y automatización en hoteles';
 const description =
@@ -16,11 +15,11 @@ export const metadata: Metadata = {
   openGraph: { title, description, url: '/', locale: 'es_ES', type: 'website' },
 };
 
-export const viewport: Viewport = { themeColor: '#260c17' };
+export const viewport: Viewport = { themeColor: '#ffffff' };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="es" className={`dark ${instrument.variable} ${newsreader.variable}`}>
+    <html lang="es" className={onest.variable}>
       <body className="antialiased">{children}</body>
     </html>
   );

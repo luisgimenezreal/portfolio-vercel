@@ -26,7 +26,7 @@ export default function ProjectPage({ params }: { params: Promise<{ id: string }
                 Proyecto no encontrado
               </h1>
               <Link
-                href="/#sobre"
+                href="/#proyectos"
                 className="text-blue-600 dark:text-blue-400 hover:underline"
               >
                 Volver a proyectos
@@ -50,7 +50,7 @@ export default function ProjectPage({ params }: { params: Promise<{ id: string }
             transition={{ duration: 0.6 }}
           >
             <Link
-              href="/#sobre"
+              href="/#proyectos"
               className="inline-flex items-center space-x-2 text-blue-600 dark:text-blue-400 hover:text-blue-800 dark:hover:text-blue-300 mb-8 transition-colors"
             >
               <ArrowLeft size={20} />

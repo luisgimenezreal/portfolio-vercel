@@ -1,52 +1,51 @@
 @import "tailwindcss";
 @import "./sitio.css";
 
-/* La web es siempre oscura: las variantes dark: se activan con la clase del <html> */
+/* La web es siempre clara: las variantes dark: solo se activarían con la clase .dark */
 @custom-variant dark (&:where(.dark, .dark *));
 
 /* Paleta de las páginas de proyectos y notebooks, a juego con la portada */
 @theme inline {
-  --font-sans: var(--font-instrument);
-  --font-serif: var(--font-newsreader);
-  --color-gray-900: #260c17;
-  --color-gray-800: #3a1524;
-  --color-gray-700: #5a2d3e;
-  --color-gray-600: #7d4c5d;
-  --color-gray-500: #b98f98;
-  --color-gray-400: #d9b9bd;
-  --color-gray-300: #ead2d3;
-  --color-gray-100: #fbeee9;
-  --color-blue-300: #ffb3a3;
-  --color-blue-400: #ff8f78;
-  --color-blue-600: #ff8f78;
-  --color-blue-800: #7d4c5d;
-  --color-blue-900: #7a3140;
-  --color-purple-600: #ffb3a3;
-  --color-purple-900: #5a2d3e;
+  --font-sans: var(--font-onest);
+  --color-gray-50: #f2f0ec;
+  --color-gray-100: #f2f0ec;
+  --color-gray-900: #121212;
+  --color-gray-800: #2a2a29;
+  --color-gray-700: #3d3c3a;
+  --color-gray-600: #5b5a57;
+  --color-blue-50: #eef1ff;
+  --color-blue-100: #dfe6ff;
+  --color-blue-600: #1b4dff;
+  --color-blue-700: #143ccc;
+  --color-blue-800: #143ccc;
+  --color-purple-50: #eef1ff;
+  --color-purple-100: #dfe6ff;
+  --color-purple-600: #1b4dff;
+  --color-purple-700: #143ccc;
 }
 
 html {
   scroll-behavior: smooth;
-  color-scheme: dark;
-  scrollbar-color: #7d4c5d #260c17;
+  scroll-padding-top: 20px;
+  overflow-x: clip;
+  color-scheme: light;
 }
 
 body {
-  background: #260c17;
-  color: #fbeee9;
-  font-family: var(--font-instrument), system-ui, sans-serif;
+  background: #fff;
+  color: #121212;
+  font-family: var(--font-onest), system-ui, sans-serif;
+}
+
+::selection {
+  background: #1b4dff;
+  color: #fff;
 }
 
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
   }
-}
-
-/* Texto oscuro sobre el coral, para que se lea */
-.bg-blue-600,
-.bg-blue-600 .text-white {
-  color: #260c17;
 }
 
 /* Notebook viewer styles */

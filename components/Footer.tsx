@@ -4,8 +4,9 @@ import { personalInfo } from '@/data/personal';
 export default function Footer() {
   return (
     <div className="sitio">
-      <footer className="foot" id="contacto">
-        <div className="in">
+      <footer className="in">
+        <section className="end" id="contacto">
+          <h2>¿Hablamos?</h2>
           <a className="mail" href={`mailto:${personalInfo.email}`}>
             {personalInfo.email}
           </a>
@@ -18,7 +19,7 @@ export default function Footer() {
               GitHub
             </a>
           </div>
-        </div>
+        </section>
       </footer>
     </div>
   );
